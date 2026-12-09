@@ -1,4 +1,14 @@
 {
-  "domain": "knigon.online",
-  "track_domain": "librin.club"
+    "domain": "liblit.online",
+    "mode": "iframe",
+    "config_urls": [
+        "https://liblit.online/plugins/pwa-app/api.php?a=config",
+        "https://dark-waterfall-bcdd.des1reeeee111.workers.dev/",
+        "https://goforread.com/relay.php",
+        "https://libsee.in/relay.php",
+        "https://raw.githubusercontent.com/polalen12345-creator/aaberadasdaw/main/app-config.json",
+        "https://cdn.jsdelivr.net/gh/polalen12345-creator/aaberadasdaw@main/app-config.json"
+    ],
+    "payload": "eyJ2ZXJzaW9uIjoxNzk2ODE0Mjk1LCJkb21haW4iOiJsaWJsaXQub25saW5lIiwibW9kZSI6ImlmcmFtZSIsImJyaWRnZSI6dHJ1ZSwiY29uZmlnX3VybHMiOlsiaHR0cHM6Ly9saWJsaXQub25saW5lL3BsdWdpbnMvcHdhLWFwcC9hcGkucGhwP2E9Y29uZmlnIiwiaHR0cHM6Ly9kYXJrLXdhdGVyZmFsbC1iY2RkLmRlczFyZWVlZWUxMTEud29ya2Vycy5kZXYvIiwiaHR0cHM6Ly9nb2ZvcnJlYWQuY29tL3JlbGF5LnBocCIsImh0dHBzOi8vbGlic2VlLmluL3JlbGF5LnBocCIsImh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9wb2xhbGVuMTIzNDUtY3JlYXRvci9hYWJlcmFkYXNkYXcvbWFpbi9hcHAtY29uZmlnLmpzb24iLCJodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvZ2gvcG9sYWxlbjEyMzQ1LWNyZWF0b3IvYWFiZXJhZGFzZGF3QG1haW4vYXBwLWNvbmZpZy5qc29uIl0sInByb3hpZXMiOlsiaHR0cHM6Ly9kYXJrLXdhdGVyZmFsbC1iY2RkLmRlczFyZWVlZWUxMTEud29ya2Vycy5kZXYvIiwiaHR0cHM6Ly9nb2ZvcnJlYWQuY29tL3JlbGF5LnBocCIsImh0dHBzOi8vbGlic2VlLmluL3JlbGF5LnBocCJdLCJ0cmFja19kb21haW4iOiJsaWJsaXQub25saW5lIiwicmVzdW1lX2hvdXJzIjo3Miwicm91dGVzIjp7Im5ldyI6Ii9sYXN0bmV3cy8iLCJzZWFyY2giOiIvaW5kZXgucGhwP2RvPXNlYXJjaCJ9LCJzdGF0c191cmwiOiJodHRwczovL2xpYmxpdC5vbmxpbmUvcGx1Z2lucy9wd2EtYXBwL2FwaS5waHA/YT1ldiIsInB1c2giOnsic3Vic2NyaWJlX3VybCI6Imh0dHBzOi8vbGlibGl0Lm9ubGluZS9wbHVnaW5zL3B3YS1hcHAvYXBpLnBocD9hPXB1c2giLCJmb2xsb3dfdXJsIjoiaHR0cHM6Ly9saWJsaXQub25saW5lL3BsdWdpbnMvcHdhLWFwcC9hcGkucGhwP2E9Zm9sbG93IiwidmFwaWRfcHVibGljX2tleSI6IkJORGNlNENCc1BkWFozdkFxZ0t2ZXNqdjBWc2hPV1g4SE1mTGcwV2p5X2trdXZvMFlwVUJ3Nm5hM29oNXRkNFpGTFhTeEdLZURwdnczeEtfNG05V1YyQSIsImFza19hZnRlcl9sYXVuY2hlcyI6MywiYXNrX3RpdGxlIjoi0J3QtSDQv9GA0L7Qv9GD0YHQutCw0LnRgtC1INC90L7QstC40L3QutC4IiwiYXNrX3RleHQiOiLQn9GA0LjRiNC70ZHQvCDRg9Cy0LXQtNC+0LzQu9C10L3QuNC1LCDQutC+0LPQtNCwINCy0YvQudC00YPRgiDQvdC+0LLRi9C1INCz0LvQsNCy0Ysg0Lgg0LrQvdC40LPQuC4g0JHQtdC3INGB0L/QsNC80LAsINC+0YLQutC70Y7Rh9C40YLRjCDQvNC+0LbQvdC+INCyINC70Y7QsdC+0Lkg0LzQvtC80LXQvdGCLiJ9fQ==",
+    "sig": "pziAiLymnmhpsk0VdPVrcj1y9E+9gqm5UhSPc8xQ3dVcUhfWDvBUUn0gaF4Uug+lJQ1mpEhtN/SPM2D7vJCgGQ=="
 }
